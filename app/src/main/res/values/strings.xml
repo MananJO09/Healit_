@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">HealIt</string>
+    <string name="welcome_user">Hello, User 👋 Welcome to HealIt</string>
+    <string name="find_therapist">Find Therapist</string>
+    <string name="book_appointment">Book Appointment</string>
+    <string name="check_symptoms">Check Symptoms</string>
+    <string name="upcoming_appointment">Upcoming Appointment: None</string>
+    <string name="logout">Logout</string>
+</resources>
